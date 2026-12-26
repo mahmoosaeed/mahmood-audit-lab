@@ -23,3 +23,7 @@ Running Llama 3.2 3B Instruct (`Q4_K_M`, `1.87 GiB`) on `7.2 GiB` RAM / Qualcomm
 - Build flags: `-DLLAMA_CURL=OFF -DLLAMA_OPENSSL=OFF -j1` (avoids OpenSSL 4.1.1 error and Android `signal 9` OOM kills).
 - Adreno 619 Vulkan lacks `16-bit storage` (`fp16: 0`), so CPU-native `-ngl 0` is used.
 - Low-RAM flags for multitasking: `--no-repack --cache-ram 0 --no-warmup`.
+
+## نموذج تقرير حقيقي | Sample Audit Report
+يمكنك الاطلاع على مثال فعلي لشكل التقرير الذي يتسلّمه العميل (مبني على `audit_sample_demo` وفحص `mos check --lang ar`):
+- [`sample_audit_report.json`](./sample_audit_report.json)

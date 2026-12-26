@@ -1,0 +1,32 @@
+{
+  "report_type": "pre_launch_qa_sample",
+  "disclaimer": "مراجعة جودة وجاهزية ما قبل الإطلاق وليست شهادة أمن سيبراني رسمية. هذا مثال توضيحي مبني على مشروع تجريبي (audit_sample_demo).",
+  "project_audit": {
+    "target": "audit_sample_demo",
+    "system_id": "mahmood_knowledge_os",
+    "profile": "strict",
+    "status": "PASSED",
+    "ok": true,
+    "run_id": "run_2da04c301ad6",
+    "evidence_id": "ev_241089a55da9",
+    "sha256": "cd0eb53c99d4fa27005632069e64d026941c4f9afccd6ea713276d778dc29fa5",
+    "evidence_verified": true
+  },
+  "arabic_text_check_example": {
+    "tool": "mos check --lang ar",
+    "ok": false,
+    "finding_count": 1,
+    "audit_logged": true,
+    "findings": [
+      {
+        "code": "UNBALANCED_CODE_FENCE",
+        "severity": "HIGH",
+        "description": "كتلة كود Markdown غير مغلقة داخل النص العربي."
+      }
+    ]
+  },
+  "contact": {
+    "channel": "https://t.me/mahmood_audit_lab",
+    "handle": "@Mahmoud1444a"
+  }
+}
